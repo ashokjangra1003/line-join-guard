@@ -1,0 +1,8 @@
+/line-join-guard
+/line-join-guard.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
